@@ -631,4 +631,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-627.js","t":"Remember the List","d":"Memorize the list in 5 seconds, then grab every item off the shelves. No second chances.","c":"brain"},
   {"f":"assets/games/gig-628.js","t":"Swipe the Notifications","d":"Alerts keep piling up. Swipe each one the way its arrow points — left to dismiss, right to keep. Don't let them stack up!","c":"drag"},
   {"f":"assets/games/gig-629.js","t":"Reel in the Catch","d":"Six bites, one patient angler. Watch the bobber — strike the instant it dips, or the fish swims off laughing.","c":"timing"},
+  {"f":"assets/games/gig-630.js","t":"Escalator Etiquette","d":"Eight standers, one left lane, zero apologies left. Weave up the escalator without bumping a soul.","c":"move"},
 ];
