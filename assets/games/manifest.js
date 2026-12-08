@@ -633,4 +633,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-629.js","t":"Reel in the Catch","d":"Six bites, one patient angler. Watch the bobber — strike the instant it dips, or the fish swims off laughing.","c":"timing"},
   {"f":"assets/games/gig-630.js","t":"Escalator Etiquette","d":"Eight standers, one left lane, zero apologies left. Weave up the escalator without bumping a soul.","c":"move"},
   {"f":"assets/games/gig-631.js","t":"Hold the Lantern","d":"A paper lantern, a night wind, one small flame. Shield it through every gust.","c":"hold"},
+  {"f":"assets/games/gig-632.js","t":"Pick the Ripe Strawberries","d":"Strawberries ripen on the garden plants. Tap the red ones to pick them — a green one is not ready yet, and your basket knows the difference.","c":"aim"},
 ];
