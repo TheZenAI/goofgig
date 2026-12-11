@@ -636,4 +636,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-632.js","t":"Pick the Ripe Strawberries","d":"Strawberries ripen on the garden plants. Tap the red ones to pick them — a green one is not ready yet, and your basket knows the difference.","c":"aim"},
   {"f":"assets/games/gig-633.js","t":"The Missing Snack","d":"Five snacks on the shelf. One vanishes. Spot which one is gone — before the fridge light goes out.","c":"brain"},
   {"f":"assets/games/gig-634.js","t":"Seagull Snack Run","d":"Fries rain off the pier. Steer the seagull to catch them — and dodge the beach balls.","c":"move"},
+  {"f":"assets/games/gig-635.js","t":"Mute Button Panic","d":"The call rolls on and someone gets asked for their take. Unmute fast when it's you — and stay muted when it isn't.","c":"timing"},
 ];
