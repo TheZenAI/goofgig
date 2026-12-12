@@ -637,4 +637,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-633.js","t":"The Missing Snack","d":"Five snacks on the shelf. One vanishes. Spot which one is gone — before the fridge light goes out.","c":"brain"},
   {"f":"assets/games/gig-634.js","t":"Seagull Snack Run","d":"Fries rain off the pier. Steer the seagull to catch them — and dodge the beach balls.","c":"move"},
   {"f":"assets/games/gig-635.js","t":"Mute Button Panic","d":"The call rolls on and someone gets asked for their take. Unmute fast when it's you — and stay muted when it isn't.","c":"timing"},
+  {"f":"assets/games/gig-636.js","t":"Rock the Hammock","d":"The cat is napping in the hammock. Hold to push, let go to settle — keep the sway in the green, gusts and all.","c":"hold"},
 ];
