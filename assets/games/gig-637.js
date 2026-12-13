@@ -152,17 +152,22 @@ registerGame({
         // cosy room
         g.fillStyle = dark ? "#2a1622" : "#fdf2f8"; g.fillRect(0, 0, W, H);
         g.fillStyle = dark ? "#3b1d2e" : "#fbcfe8"; g.fillRect(0, 348, W, 92);
-        // rug
+        // flat rug on the floor
         g.fillStyle = dark ? "#4a2438" : "#f9a8d4";
-        g.beginPath(); g.arc(392, 392, 190, 0, 7); g.fill();
+        rr(g, 196, 362, 428, 54, 27); g.fill();
         g.fillStyle = dark ? "#3b1d2e" : "#fbcfe8";
-        g.beginPath(); g.arc(392, 392, 150, 0, 7); g.fill();
-        // armchair hint on the left
-        g.fillStyle = dark ? "#334155" : "#93c5fd";
-        rr(g, 36, 150, 96, 150, 18); g.fill();
-        g.fillStyle = dark ? "#1e293b" : "#60a5fa";
-        rr(g, 52, 176, 64, 96, 12); g.fill();
-        rr(g, 28, 252, 112, 44, 14); g.fill();
+        rr(g, 232, 374, 356, 32, 16); g.fill();
+        // armchair on the left
+        g.fillStyle = dark ? "#1e293b" : "#38bdf8";
+        rr(g, 46, 138, 92, 142, 18); g.fill();
+        g.fillStyle = dark ? "#334155" : "#7dd3fc";
+        rr(g, 60, 154, 64, 92, 12); g.fill();
+        g.fillStyle = dark ? "#1e293b" : "#38bdf8";
+        rr(g, 30, 214, 28, 72, 13); g.fill();
+        rr(g, 126, 214, 28, 72, 13); g.fill();
+        g.fillStyle = dark ? "#0f172a" : "#0284c7";
+        rr(g, 40, 252, 104, 36, 13); g.fill();
+        g.fillRect(50, 288, 10, 22); g.fillRect(124, 288, 10, 22);
         // basket with spare yarn
         g.fillStyle = "#b45309"; rr(g, 150, 330, 104, 52, 6); g.fill();
         g.fillStyle = "#92400e"; g.fillRect(150, 330, 104, 10);
@@ -190,8 +195,8 @@ registerGame({
         g.quadraticCurveTo(300, 392 - Math.sin(t * 2) * 6, tx, ty);
         g.stroke();
         // the ball
-        g.fillStyle = "rgba(0,0,0,.15)";
-        g.beginPath(); g.arc(CX + 6, CY + ballR + 12, ballR * 0.8, 0, 7); g.fill();
+        g.fillStyle = "rgba(0,0,0,.10)";
+        rr(g, CX - ballR * 0.62, CY + ballR + 14, ballR * 1.24, 13, 7); g.fill();
         g.fillStyle = "#ec4899";
         g.beginPath(); g.arc(CX, CY, ballR, 0, 7); g.fill();
         // wound layers rotate with progress
@@ -204,6 +209,11 @@ registerGame({
           var start = net * 0.7 + i * 1.35;
           g.beginPath(); g.arc(CX, CY, rr2, start, start + 4.4); g.stroke();
         }
+        g.strokeStyle = "#be185d"; g.lineWidth = 3;
+        g.beginPath(); g.arc(CX - ballR * 0.55, CY, ballR * 0.95, -0.9, 0.9); g.stroke();
+        g.beginPath(); g.arc(CX + ballR * 0.55, CY, ballR * 0.95, Math.PI - 0.9, Math.PI + 0.9); g.stroke();
+        g.strokeStyle = "#f9a8d4";
+        g.beginPath(); g.arc(CX, CY - ballR * 0.55, ballR * 0.95, 0.7, 2.4); g.stroke();
         g.fillStyle = "rgba(255,255,255,.35)";
         g.beginPath(); g.arc(CX - ballR * 0.34, CY - ballR * 0.36, ballR * 0.2, 0, 7); g.fill();
         // progress ring around the ball
