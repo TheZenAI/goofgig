@@ -308,7 +308,7 @@ registerGame({
             drawCar(g, cell.x + cw / 2, baseY, carW, isT ? "#ef4444" : "#7d8aa5", isT, t, !isT);
           }
           if (isT && phase === "memorize")
-            txt(g, "YOUR CAR", cell.x + cw / 2, cell.y + ch - 10, 13, "#fde68a");
+            txt(g, "YOUR CAR", cell.x + cw / 2 - 10, baseY - carW * 0.56, 13, "#fde68a");
         }
         // sparkles
         for (var si = sparkles.length - 1; si >= 0; si--) {
