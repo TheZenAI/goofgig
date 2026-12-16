@@ -641,4 +641,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-637.js","t":"Wind the Yarn Ball","d":"The yarn escaped its basket again. Drag in circles to wind it back into a ball — and lift your hand when the cat paw comes swatting.","c":"drag"},
   {"f":"assets/games/gig-638.js","t":"Scoop the Goldfish","d":"A paper net, a fairground tank, and goldfish with zero respect. Scoop five — slowly, or the paper tears.","c":"move"},
   {"f":"assets/games/gig-639.js","t":"Hang the Ornaments","d":"Eight glass ornaments swing over the tree. Tap to let go — land each one on a glowing hook, or sweep up the pieces.","c":"aim"},
+  {"f":"assets/games/gig-640.js","t":"Where's My Car?","d":"Five parking levels, one red car, zero memory. Memorise your bay before every car turns identical — then tap where you left it.","c":"brain"},
 ];
