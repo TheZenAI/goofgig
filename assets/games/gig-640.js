@@ -64,7 +64,7 @@ registerGame({
     var sparkles = [];
 
     function el(now) { if (!isFinite(now)) now = 0; if (t0 < 0) t0 = now; return Math.max(0, now - t0); }
-    function say(t, c) { flashTxt = t; flashCol = c; flash = 1.15; }
+    function say(t, c) { flashTxt = t; flashCol = c; flash = 0.9; }
     function cfg() { return ROUNDS[Math.min(round, TOTAL - 1)]; }
     function cellW() { return AREA.w / cfg().cols; }
     function cellH() { return AREA.h / cfg().rows; }
@@ -299,7 +299,7 @@ registerGame({
             g.stroke();
           }
           var carW = Math.min(cw - 26, 158);
-          var baseY = cell.y + ch - 16;
+          var baseY = cell.y + ch * 0.84;
           if (phase === "memorize") {
             drawCar(g, cell.x + cw / 2, baseY, carW, isT ? "#ef4444" : carCols[i], isT, t, false);
           } else if (phase === "recall") {
@@ -308,7 +308,7 @@ registerGame({
             drawCar(g, cell.x + cw / 2, baseY, carW, isT ? "#ef4444" : "#7d8aa5", isT, t, !isT);
           }
           if (isT && phase === "memorize")
-            txt(g, "YOUR CAR", cell.x + cw / 2, cell.y + 15, 13, "#fde68a");
+            txt(g, "YOUR CAR", cell.x + cw / 2, cell.y + ch - 10, 13, "#fde68a");
         }
         // sparkles
         for (var si = sparkles.length - 1; si >= 0; si--) {
