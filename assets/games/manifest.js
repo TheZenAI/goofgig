@@ -643,4 +643,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-639.js","t":"Hang the Ornaments","d":"Eight glass ornaments swing over the tree. Tap to let go — land each one on a glowing hook, or sweep up the pieces.","c":"aim"},
   {"f":"assets/games/gig-640.js","t":"Where's My Car?","d":"Five parking levels, one red car, zero memory. Memorise your bay before every car turns identical — then tap where you left it.","c":"brain"},
   {"f":"assets/games/gig-641.js","t":"Pull the Gingerbread","d":"Five trays of gingerbread are baking. Watch the colour through the oven window and pull each tray the moment it turns golden.","c":"timing"},
+  {"f":"assets/games/gig-642.js","t":"Paint the Nails","d":"Five bare nails, five bright colours, one wobbly brush. Drag to paint every nail glossy — and keep the polish off the skin.","c":"drag"},
 ];
