@@ -363,7 +363,7 @@ registerGame({
         if (flashT > 0 && flash) txt(g, flash, W / 2, 140, 21, flashGood ? "#86efac" : "#fca5a5");
 
         // pressure gauge
-        var gx = 150, gw = 420, gy = 420;
+        var gx = 150, gw = 420, gy = 412;
         g.fillStyle = "rgba(12,10,9,.72)"; rr(g, gx - 10, gy - 34, gw + 20, 52, 12); g.fill();
         g.fillStyle = "#44403c"; rr(g, gx, gy - 10, gw, 16, 8); g.fill();
         if (puff < PUFFS) {
