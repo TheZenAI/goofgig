@@ -645,4 +645,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-641.js","t":"Pull the Gingerbread","d":"Five trays of gingerbread are baking. Watch the colour through the oven window and pull each tray the moment it turns golden.","c":"timing"},
   {"f":"assets/games/gig-642.js","t":"Paint the Nails","d":"Five bare nails, five bright colours, one wobbly brush. Drag to paint every nail glossy — and keep the polish off the skin.","c":"drag"},
   {"f":"assets/games/gig-643.js","t":"Shovel the Driveway","d":"Fresh snow, one shovel, 25 seconds. Clear the whole driveway — watch for ice hiding under the drifts.","c":"move"},
+  {"f":"assets/games/gig-644.js","t":"Pump the Bellows","d":"The fire is sulking and the room is freezing. Hold to squeeze the bellows, let go to puff — land each gust in the glowing band, or scatter the embers.","c":"hold"},
 ];
