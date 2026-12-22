@@ -647,4 +647,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-643.js","t":"Shovel the Driveway","d":"Fresh snow, one shovel, 25 seconds. Clear the whole driveway — watch for ice hiding under the drifts.","c":"move"},
   {"f":"assets/games/gig-644.js","t":"Pump the Bellows","d":"The fire is sulking and the room is freezing. Hold to squeeze the bellows, let go to puff — land each gust in the glowing band, or scatter the embers.","c":"hold"},
   {"f":"assets/games/gig-645.js","t":"Curl It to the Button","d":"Five granite stones, one icy house, and a broom with opinions. Drag back, let go, and park each stone on the button — mind the curl.","c":"aim"},
+  {"f":"assets/games/gig-646.js","t":"Double the Recipe","d":"The recipe serves two. The whole family just showed up hungry. Scale every ingredient to the new headcount before the pot boils over.","c":"brain"},
 ];
