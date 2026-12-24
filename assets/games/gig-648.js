@@ -151,9 +151,10 @@ registerGame({
         if (!dragging) { prevX = p.x; prevY = p.y; return; }
         var moved = dist(prevX, prevY, p.x, p.y);
         var next = dots[Math.min(dotIdx, dots.length - 1)];
-        if (moved > 2 && next && dist(p.x, p.y, next.x, next.y) > 78 && !segNearDot(prevX, prevY, p.x, p.y)) {
+        var onPaper = p.x > GX - 30 && p.x < GX + GW + 30 && p.y > GY - 30 && p.y < GY + GH + 30;
+        if (onPaper && moved > 2 && next && dist(p.x, p.y, next.x, next.y) > 78 && !segNearDot(prevX, prevY, p.x, p.y)) {
           stray += moved;
-          if (strayMarks.length < 60 && Math.random() < 0.5)
+          if (strayMarks.length < 36 && p.x > GX && p.x < GX + GW && p.y > GY && p.y < GY + GH && Math.random() < 0.4)
             strayMarks.push({ x: p.x, y: p.y, a: Math.atan2(p.y - prevY, p.x - prevX) });
         }
         // walk the pointer segment so fast drags still catch dots
@@ -247,7 +248,6 @@ registerGame({
         for (var ri = 0; ri < 5; ri++) { g.beginPath(); g.arc(0, -52 + ri * 27, 4, 0, 7); g.fill(); }
         g.fillStyle = "#dbeafe"; g.beginPath(); g.ellipse(0, -74, 16, 6, 0, 0, 7); g.fill();
         g.restore();
-        txt(g, "spare paper", 88, 388, 11, "rgba(220,252,231,.65)");
         txt(g, "cocoa break later", 638, 362, 11, "rgba(220,252,231,.65)");
 
         // ---- the present ----
@@ -354,7 +354,8 @@ registerGame({
         }
 
         // tape tail from last sealed dot to the roll
-        if (phase === "play" && dotIdx > 0 && dotIdx < dots.length) {
+        if (phase === "play" && dotIdx > 0 && dotIdx < dots.length &&
+            dist(rollX, rollY, dots[dotIdx - 1].x, dots[dotIdx - 1].y) < 190) {
           g.strokeStyle = "rgba(254,243,199,.65)"; g.lineWidth = 11; g.lineCap = "round";
           g.beginPath();
           g.moveTo(dots[dotIdx - 1].x, dots[dotIdx - 1].y);
