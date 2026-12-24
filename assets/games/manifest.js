@@ -649,4 +649,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-645.js","t":"Curl It to the Button","d":"Five granite stones, one icy house, and a broom with opinions. Drag back, let go, and park each stone on the button — mind the curl.","c":"aim"},
   {"f":"assets/games/gig-646.js","t":"Double the Recipe","d":"The recipe serves two. The whole family just showed up hungry. Scale every ingredient to the new headcount before the pot boils over.","c":"brain"},
   {"f":"assets/games/gig-647.js","t":"Crack the Walnuts","d":"Eight walnuts, one very serious wooden soldier. Tap to bite when the lever needle hits the green — too weak dents it, too strong smashes it.","c":"timing"},
+  {"f":"assets/games/gig-648.js","t":"Tape the Presents","d":"Five presents, five flapping paper seams, one tape roll. Drag along each glowing seam to seal it before midnight — crooked tape counts against you.","c":"drag"},
 ];
