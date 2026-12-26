@@ -407,10 +407,10 @@ registerGame({
         }
         txt(g, "seated " + boarded + "/" + emptyTotal, 300, 41, 15, "#bae6fd");
         var left = Math.max(0, CAP - t);
-        g.fillStyle = "rgba(0,0,0,.4)"; rr(g, 470, 32, 170, 12, 6); g.fill();
+        g.fillStyle = "rgba(0,0,0,.4)"; rr(g, 440, 32, 150, 12, 6); g.fill();
         g.fillStyle = left < 6 ? "#ef4444" : "#38bdf8";
-        rr(g, 472, 34, 166 * clamp(left / CAP, 0, 1), 8, 4); g.fill();
-        txt(g, left.toFixed(0) + "s", 668, 40, 16, left < 6 ? "#f87171" : "#bae6fd");
+        rr(g, 442, 34, 146 * clamp(left / CAP, 0, 1), 8, 4); g.fill();
+        txt(g, left.toFixed(0) + "s", 612, 40, 16, left < 6 ? "#f87171" : "#bae6fd");
 
         // snowfall
         g.fillStyle = "rgba(255,255,255,.85)";
