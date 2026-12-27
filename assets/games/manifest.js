@@ -652,4 +652,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-648.js","t":"Tape the Presents","d":"Five presents, five flapping paper seams, one tape roll. Drag along each glowing seam to seal it before midnight — crooked tape counts against you.","c":"drag"},
   {"f":"assets/games/gig-649.js","t":"Magnet Crane Cleanup","d":"Eight metal scraps, one swinging magnet crane, and a floor full of impostors. Hover to latch pieces on, carry them gently to the bin — whip it too fast and they slip off.","c":"move"},
   {"f":"assets/games/gig-650.js","t":"Load the Chairlift","d":"Eight chairs swing past the loading ramp. Send each skier onto an empty seat — and never into a snowman.","c":"timing"},
+  {"f":"assets/games/gig-651.js","t":"Build the Snowman","d":"Three snowballs, a hat, a scarf and one carrot. Drag him together biggest-first — land each piece off-center and he leans.","c":"drag"},
 ];
