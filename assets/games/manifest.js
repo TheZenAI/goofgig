@@ -656,4 +656,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-652.js","t":"Shield the Candle Flame","d":"The power is out and the window will not shut. Hold on the side each gust blows from to cup the flame — and let go before your fingers get toasty.","c":"hold"},
   {"f":"assets/games/gig-653.js","t":"Stamp the Loyalty Card","d":"Six empty circles, one rubber stamp, and a customer who keeps nudging the card. Stamp each circle dead-centre — and re-ink before the stamp fades.","c":"aim"},
   {"f":"assets/games/gig-654.js","t":"Split the Bill","d":"Six restaurant bills, a table of hungry friends, and one very patient waiter. Add the tip, divide by heads, and tap what each person owes.","c":"brain"},
+  {"f":"assets/games/gig-655.js","t":"Ring In the New Year","d":"Six pulls of the rope take the tower clock from 23:00 to midnight. Tap when the swinging clapper crosses the golden zone — and mind the rooftop wind.","c":"timing"},
 ];
