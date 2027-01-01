@@ -195,7 +195,7 @@ registerGame({
           }
           if (gust && gustWarned !== gust.idx) {
             gustWarned = gust.idx;
-            floater(W / 2, 64, gust.ax > 0 ? "Wind gust — pushing right!" : "Wind gust — pushing left!", "#bae6fd");
+            floater(W / 2, 80, gust.ax > 0 ? "Wind gust — pushing right!" : "Wind gust — pushing left!", "#bae6fd");
             blip(320, 0.35, "triangle", 0.04);
           }
           if (photos.length < SHOTS.length && t >= SHOTS[photos.length]) snap(t);
@@ -233,12 +233,14 @@ registerGame({
         g.fillStyle = "#fff7dd";
         g.beginPath(); g.arc(sun.x, sun.y, 24, 0, 7); g.fill();
         // drifting dawn clouds
-        g.fillStyle = "rgba(255,183,165,.5)";
+        g.fillStyle = "rgba(255,196,178,.38)";
         for (var ci = 0; ci < 4; ci++) {
           var cx = ((ci * 230 + t * (9 + ci * 4)) % 860) - 70;
           var cy = 84 + ci * 46;
-          g.beginPath(); g.ellipse(cx, cy, 64, 13, 0, 0, 7); g.fill();
-          g.beginPath(); g.ellipse(cx + 34, cy - 8, 40, 11, 0, 0, 7); g.fill();
+          g.beginPath(); g.ellipse(cx, cy, 58, 12, 0, 0, 7); g.fill();
+          g.beginPath(); g.ellipse(cx - 26, cy - 7, 30, 13, 0, 0, 7); g.fill();
+          g.beginPath(); g.ellipse(cx + 8, cy - 12, 34, 16, 0, 0, 7); g.fill();
+          g.beginPath(); g.ellipse(cx + 38, cy - 6, 26, 11, 0, 0, 7); g.fill();
         }
         // distant mountains
         g.fillStyle = "#3a4470";
@@ -390,7 +392,7 @@ registerGame({
           fo.life -= dt; fo.y -= dt * 24;
           if (fo.life <= 0) { floaters.splice(fi, 1); continue; }
           g.globalAlpha = clamp(fo.life, 0, 1);
-          txt(g, fo.s, clamp(fo.x, 150, W - 150), clamp(fo.y, 40, H - 70), 19, fo.col);
+          txt(g, fo.s, clamp(fo.x, 150, W - 150), clamp(fo.y, 78, H - 70), 19, fo.col);
           g.globalAlpha = 1;
         }
         if (celebrate > 0) txt(g, "HAPPY NEW YEAR!", W / 2, 92, 32, "#fde68a");
